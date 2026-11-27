@@ -1,7 +1,20 @@
 <?php
 
 declare(strict_types=1);
+use App\Filament\Resources\Devices\DeviceResource;
 use App\Filament\Resources\Purchases\PurchaseResource;
+use App\Filament\Resources\ShiftCal\CloudBackups\CloudBackupResource;
+use App\Filament\Resources\ShiftCal\Events\EventResource;
+use App\Filament\Resources\ShiftCal\NotificationPreferences\NotificationPreferenceResource;
+use App\Filament\Resources\ShiftCal\PartnerInvitations\PartnerInvitationResource;
+use App\Filament\Resources\ShiftCal\PartnerLinks\PartnerLinkResource;
+use App\Filament\Resources\ShiftCal\PushDeliveries\PushDeliveryResource;
+use App\Filament\Resources\ShiftCal\PushDevices\PushDeviceResource;
+use App\Filament\Resources\ShiftCal\PushOutboxes\PushOutboxResource;
+use App\Filament\Resources\ShiftCal\SharedPlans\SharedPlanResource;
+use App\Filament\Resources\ShiftCal\ShiftTemplates\ShiftTemplateResource;
+use App\Filament\Resources\ShiftCal\TemplateApplications\TemplateApplicationResource;
+use App\Filament\Resources\ShiftCal\WageSettings\WageSettingResource;
 use App\Filament\Resources\StoreNotifications\StoreNotificationResource;
 use BezhanSalleh\FilamentShield\Resources\Roles\RoleResource;
 use Filament\Pages\Dashboard;
@@ -188,6 +201,19 @@ return [
     'resources' => [
         'subject' => 'model',
         'manage' => [
+            DeviceResource::class => ['viewAny', 'view'],
+            CloudBackupResource::class => ['viewAny', 'view'],
+            EventResource::class => ['viewAny', 'view'],
+            NotificationPreferenceResource::class => ['viewAny', 'view'],
+            PartnerInvitationResource::class => ['viewAny', 'view'],
+            PartnerLinkResource::class => ['viewAny', 'view'],
+            PushDeliveryResource::class => ['viewAny', 'view'],
+            PushDeviceResource::class => ['viewAny', 'view'],
+            PushOutboxResource::class => ['viewAny', 'view'],
+            SharedPlanResource::class => ['viewAny', 'view'],
+            ShiftTemplateResource::class => ['viewAny', 'view'],
+            TemplateApplicationResource::class => ['viewAny', 'view'],
+            WageSettingResource::class => ['viewAny', 'view'],
             PurchaseResource::class => ['viewAny', 'view'],
             StoreNotificationResource::class => ['viewAny', 'view'],
             RoleResource::class => [
