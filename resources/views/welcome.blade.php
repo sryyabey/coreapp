@@ -37,7 +37,7 @@
             @endforeach
             <a href="https://sryya.dev/{{ $language === 'tr' ? '' : $language.'/' }}blog/">{{ $copy['nav']['blog'] }}</a>
             <div class="language-switch" aria-label="{{ $copy['nav']['languageLabel'] }}">
-                @foreach (['tr', 'en', 'de', 'ru'] as $locale)
+                @foreach (['en', 'tr', 'de', 'ru'] as $locale)
                     <a href="{{ route('home', $locale === 'en' ? [] : ['lang' => $locale]) }}" class="{{ $language === $locale ? 'active' : '' }}" lang="{{ $locale }}" @if($language === $locale) aria-current="page" @endif>{{ strtoupper($locale) }}</a>
                 @endforeach
             </div>

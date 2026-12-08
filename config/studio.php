@@ -174,7 +174,7 @@ return [
                     'note' => 'Test aşamasında',
                     'details_available' => false,
                 ],
-                4 => [
+                6 => [
                     'slug' => 'skillshunter',
                     'name' => 'SkillsHunter',
                     'type' => 'Platform · Yapay Zekâ Araçları',
@@ -392,7 +392,7 @@ return [
                     'note' => 'In testing',
                     'details_available' => false,
                 ],
-                4 => [
+                6 => [
                     'slug' => 'skillshunter',
                     'name' => 'SkillsHunter',
                     'type' => 'Platform · AI Agent Skills',
@@ -610,7 +610,7 @@ return [
                     'note' => 'In der Testphase',
                     'details_available' => false,
                 ],
-                4 => [
+                6 => [
                     'slug' => 'skillshunter',
                     'name' => 'SkillsHunter',
                     'type' => 'Plattform · KI-Agenten-Skills',
@@ -828,7 +828,7 @@ return [
                     'note' => 'Тестирование',
                     'details_available' => false,
                 ],
-                4 => [
+                6 => [
                     'slug' => 'skillshunter',
                     'name' => 'SkillsHunter',
                     'type' => 'Платформа · Навыки ИИ-агентов',
