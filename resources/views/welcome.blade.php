@@ -8,15 +8,15 @@
     <meta name="theme-color" content="#07111f">
     <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('favicon.png') }}">
-    <link rel="canonical" href="{{ route('home', $language === 'tr' ? [] : ['lang' => $language]) }}">
+    <link rel="canonical" href="{{ route('home', $language === 'en' ? [] : ['lang' => $language]) }}">
     @foreach (['tr', 'en', 'de', 'ru'] as $locale)
-        <link rel="alternate" hreflang="{{ $locale }}" href="{{ route('home', $locale === 'tr' ? [] : ['lang' => $locale]) }}">
+        <link rel="alternate" hreflang="{{ $locale }}" href="{{ route('home', $locale === 'en' ? [] : ['lang' => $locale]) }}">
     @endforeach
     <link rel="alternate" hreflang="x-default" href="{{ route('home') }}">
     <meta property="og:title" content="{{ $copy['meta']['title'] }}">
     <meta property="og:description" content="{{ $copy['meta']['description'] }}">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="{{ route('home', $language === 'tr' ? [] : ['lang' => $language]) }}">
+    <meta property="og:url" content="{{ route('home', $language === 'en' ? [] : ['lang' => $language]) }}">
     <meta property="og:image" content="{{ asset('og.png') }}">
     <meta property="og:site_name" content="SryyaLabs">
     <meta name="twitter:card" content="summary_large_image">
@@ -38,7 +38,7 @@
             <a href="https://sryya.dev/{{ $language === 'tr' ? '' : $language.'/' }}blog/">{{ $copy['nav']['blog'] }}</a>
             <div class="language-switch" aria-label="{{ $copy['nav']['languageLabel'] }}">
                 @foreach (['tr', 'en', 'de', 'ru'] as $locale)
-                    <a href="{{ route('home', $locale === 'tr' ? [] : ['lang' => $locale]) }}" class="{{ $language === $locale ? 'active' : '' }}" lang="{{ $locale }}" @if($language === $locale) aria-current="page" @endif>{{ strtoupper($locale) }}</a>
+                    <a href="{{ route('home', $locale === 'en' ? [] : ['lang' => $locale]) }}" class="{{ $language === $locale ? 'active' : '' }}" lang="{{ $locale }}" @if($language === $locale) aria-current="page" @endif>{{ strtoupper($locale) }}</a>
                 @endforeach
             </div>
             <a class="nav-cta" href="#projects">{{ $copy['nav']['cta'] }}</a>

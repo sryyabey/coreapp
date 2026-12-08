@@ -9,9 +9,9 @@ class WelcomeController extends Controller
 {
     public function __invoke(Request $request): View
     {
-        $language = $request->query('lang', 'tr');
+        $language = $request->query('lang', 'en');
         $language = is_string($language) && in_array($language, ['tr', 'en', 'de', 'ru'], true)
-            ? $language : 'tr';
+            ? $language : 'en';
 
         return view('welcome', [
             'language' => $language,
