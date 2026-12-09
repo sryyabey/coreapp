@@ -113,6 +113,10 @@ return [
                     'url' => 'https://liik.net/',
                     'status' => 'development',
                     'logo' => '/images/projects/liik-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.liik',
+                        'App Store' => 'https://apps.apple.com/tr/app/liik-booking-bio-link/id6825698690',
+                    ],
                     'note' => 'Profil · Bağlantılar · Randevu',
                 ],
                 4 => [
@@ -335,6 +339,10 @@ return [
                     'url' => 'https://liik.net/',
                     'status' => 'development',
                     'logo' => '/images/projects/liik-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.liik',
+                        'App Store' => 'https://apps.apple.com/tr/app/liik-booking-bio-link/id6825698690',
+                    ],
                     'note' => 'Profile · Links · Appointments',
                 ],
                 4 => [
@@ -557,6 +565,10 @@ return [
                     'url' => 'https://liik.net/',
                     'status' => 'development',
                     'logo' => '/images/projects/liik-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.liik',
+                        'App Store' => 'https://apps.apple.com/tr/app/liik-booking-bio-link/id6825698690',
+                    ],
                     'note' => 'Profil · Links · Termine',
                 ],
                 4 => [
@@ -779,6 +791,10 @@ return [
                     'url' => 'https://liik.net/',
                     'status' => 'development',
                     'logo' => '/images/projects/liik-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.liik',
+                        'App Store' => 'https://apps.apple.com/tr/app/liik-booking-bio-link/id6825698690',
+                    ],
                     'note' => 'Профиль · Ссылки · Запись',
                 ],
                 4 => [
