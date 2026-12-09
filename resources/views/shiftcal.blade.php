@@ -52,7 +52,11 @@
         <div><span class="eyebrow">{{ $tr ? 'İşin, zamanın, hayatın.' : 'Your work. Your time. Your life.' }}</span>
             <h1>{{ $tr ? 'Vardiyaların değişir.' : 'Your shifts change.' }}<br><em>{{ $tr ? 'Hayatın akmaya devam eder.' : 'Life keeps moving.' }}</em></h1>
             <p class="intro">{{ $description }}</p>
-            <div class="actions"><a class="button" href="#features">{{ $tr ? 'ShiftCal’i keşfet' : 'Explore ShiftCal' }} <span aria-hidden="true">↓</span></a><a href="{{ route('shiftcal.support', $tr ? [] : ['lang' => 'en']) }}">{{ $tr ? 'Bize ulaş' : 'Get in touch' }}</a></div>
+            <div class="actions">
+                <a class="button" href="https://play.google.com/store/apps/details?id=dev.sryya.shiftcal">{{ $tr ? 'Google Play’den indir' : 'Get it on Google Play' }}</a>
+                <a class="button" href="https://apps.apple.com/tr/app/shiftcal-shift-schedule/id6820080428">{{ $tr ? 'App Store’dan indir' : 'Download on the App Store' }}</a>
+            </div>
+            <div class="actions"><a href="#features">{{ $tr ? 'ShiftCal’i keşfet' : 'Explore ShiftCal' }} <span aria-hidden="true">↓</span></a><a href="{{ route('shiftcal.support', $tr ? [] : ['lang' => 'en']) }}">{{ $tr ? 'Bize ulaş' : 'Get in touch' }}</a></div>
             <p class="availability">{{ $tr ? 'iOS ve Android için tasarlandı · Türkçe ve İngilizce' : 'Designed for iOS and Android · Turkish and English' }}</p>
         </div>
         <div class="preview" role="img" aria-label="{{ $tr ? 'Örnek gün planı: 09.00–17.00 vardiya, 18.00–19.00 birlikte zaman.' : 'Example daily plan: work from 09:00 to 17:00, time together from 18:00 to 19:00.' }}">

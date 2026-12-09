@@ -171,6 +171,10 @@ return [
                     'url' => '',
                     'status' => 'testing',
                     'logo' => '/images/projects/shiftcal-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.shiftcal',
+                        'App Store' => 'https://apps.apple.com/tr/app/shiftcal-shift-schedule/id6820080428',
+                    ],
                     'note' => 'Test aşamasında',
                     'details_available' => false,
                 ],
@@ -389,6 +393,10 @@ return [
                     'url' => '',
                     'status' => 'testing',
                     'logo' => '/images/projects/shiftcal-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.shiftcal',
+                        'App Store' => 'https://apps.apple.com/tr/app/shiftcal-shift-schedule/id6820080428',
+                    ],
                     'note' => 'In testing',
                     'details_available' => false,
                 ],
@@ -607,6 +615,10 @@ return [
                     'url' => '',
                     'status' => 'testing',
                     'logo' => '/images/projects/shiftcal-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.shiftcal',
+                        'App Store' => 'https://apps.apple.com/tr/app/shiftcal-shift-schedule/id6820080428',
+                    ],
                     'note' => 'In der Testphase',
                     'details_available' => false,
                 ],
@@ -825,6 +837,10 @@ return [
                     'url' => '',
                     'status' => 'testing',
                     'logo' => '/images/projects/shiftcal-logo.png',
+                    'store_links' => [
+                        'Google Play' => 'https://play.google.com/store/apps/details?id=dev.sryya.shiftcal',
+                        'App Store' => 'https://apps.apple.com/tr/app/shiftcal-shift-schedule/id6820080428',
+                    ],
                     'note' => 'Тестирование',
                     'details_available' => false,
                 ],
